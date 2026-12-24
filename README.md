@@ -9,16 +9,16 @@ the network. It is pattern matching, so it misses things. Read [Limits](#limits)
 
 ## Install
 
-Python 3.11 or newer. `OWNER` is the account that hosts this repository.
+Python 3.11 or newer.
 
 ```
-uv add "git+https://github.com/OWNER/prompt-trap"
+uv add "git+https://github.com/alanlekah/prompt-trap"
 ```
 
 For the command only:
 
 ```
-uv tool install "git+https://github.com/OWNER/prompt-trap"
+uv tool install "git+https://github.com/alanlekah/prompt-trap"
 ```
 
 ## Example
