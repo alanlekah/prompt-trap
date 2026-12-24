@@ -21,6 +21,9 @@ classifiers = [
 ]
 dependencies = []
 
+[project.scripts]
+prompt-trap = "prompt_trap.cli:main"
+
 [dependency-groups]
 dev = ["pytest>=8"]
 
